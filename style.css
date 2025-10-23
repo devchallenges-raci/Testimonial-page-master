@@ -124,19 +124,12 @@ main {
 
     .SoMe-container {
         margin: 0;
-        ;
+
     }
 
-    /* .right {
-        position: static;
-        right: auto;
+    .SoMe-container.left {
+        margin-left: 0;
     }
-
-    .left {
-        position: static;
-        right: auto;
-    } */
-
 }
 
 
