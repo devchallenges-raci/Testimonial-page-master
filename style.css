@@ -1,0 +1,145 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Sora:wght@100..800&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Sora", sans-serif;
+}
+
+body {
+    background-color: #FAFAF9;
+
+}
+
+img {
+    width: 100%;
+}
+
+p.star {
+    font-size: 3em;
+}
+
+h3 {
+    color: #52525A;
+}
+
+p {
+    padding: 10px 0;
+    color: #52525A
+}
+
+main {
+    display: flex;
+    gap: 30px;
+    width: 100%;
+    max-width: fit-content;
+    margin: 0 auto;
+    padding: 15px;
+    justify-content: space-between;
+}
+
+.header-section {
+    flex: 1;
+    width: 450px;
+}
+
+.header-section .star {
+    padding: 30px 0 10px;
+}
+
+.done {
+    padding: 20px 0 1px;
+}
+
+.done-text {
+    display: flex;
+}
+
+.done-text img {
+    width: 25px;
+}
+
+.SoMe-container.left {
+    margin-left: 80px;
+}
+
+
+.SoMe-container {
+    padding: 10px 30px 15px;
+    background-color: #FFFFFF;
+    margin: 30px 0;
+    border-radius: 10px;
+    width: 350px;
+}
+
+.SoMe-container img {
+    width: 100px;
+}
+
+.review-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+
+.SoMe-star {
+    display: flex;
+    gap: 3%;
+}
+
+.stars {
+    display: flex;
+}
+
+.stars .yellow-star,
+.stars .gray-star {
+    width: 30px;
+}
+
+@media screen and (max-width: 640px) {
+    main {
+        display: flex;
+        flex-direction: column;
+    }
+
+    main p.star {
+        font-size: 3em;
+    }
+
+
+    .header-section p {
+        font-size: 1em;
+    }
+
+    .done-text {
+        font-size: 0.8em;
+    }
+
+    .review-container {
+        flex-direction: column;
+    }
+
+    .SoMe-container {
+        margin: 0;
+        ;
+    }
+
+    /* .right {
+        position: static;
+        right: auto;
+    }
+
+    .left {
+        position: static;
+        right: auto;
+    } */
+
+}
+
+
+.break {
+    display: none;
+}
